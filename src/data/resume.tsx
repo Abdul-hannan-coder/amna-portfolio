@@ -8,7 +8,9 @@ import {
   FolderGit, 
   History, 
   Mail,
-  NotebookIcon 
+  NotebookIcon,
+  Layers,
+  FileText,
 } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
@@ -22,6 +24,7 @@ import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Java } from "@/components/ui/svgs/java";
 import { Csharp } from "@/components/ui/svgs/csharp";
 
+import { Upwork } from "@/components/tech-icons";
 import portfolioData from "../../data/portfolio.json";
 import projectsData from "../../data/projects.json";
 
@@ -46,6 +49,9 @@ const navigationIcons: Record<string, React.ComponentType<any>> = {
   about: User,
   services: Briefcase,
   skills: Code,
+  technologies: Layers,
+  resume: FileText,
+  portfolio: FolderGit,
   projects: FolderGit,
   experience: History,
   contact: Mail,
@@ -71,6 +77,7 @@ const getSocialIcon = (id: string, icon: string) => {
   const key = id.toLowerCase();
   if (key === "email" || key === "mail") return Icons.email;
   if (key === "whatsapp") return Icons.whatsapp;
+  if (key === "upwork") return Upwork;
   return Icons[key as keyof typeof Icons] || Icons.globe;
 };
 
@@ -92,8 +99,10 @@ interface Hackathon {
 
 export const DATA = {
   name: portfolioData.personal.name,
+  title: portfolioData.personal.title,
+  availability: portfolioData.personal.availability.label,
   initials: portfolioData.personal.firstName[0] + portfolioData.personal.lastName[0],
-  url: portfolioData.seo.siteUrl,
+  url: portfolioData.seo.siteUrl || "http://localhost:3000",
   location: `${portfolioData.personal.location.city}, ${portfolioData.personal.location.country}`,
   locationLink: `https://www.google.com/maps/place/${encodeURIComponent(portfolioData.personal.location.city)}`,
   description: portfolioData.hero.tagline,
@@ -110,6 +119,8 @@ export const DATA = {
     icon: getSkillIcon(skill),
   })),
 
+  technologies: portfolioData.technologies,
+
   navbar: portfolioData.navigation.map((nav) => {
     const lowerLabel = nav.label.toLowerCase();
     const IconComponent = navigationIcons[lowerLabel] || Home;
@@ -121,6 +132,8 @@ export const DATA = {
   }),
 
   contact: {
+    heading: portfolioData.contact.heading,
+    subheading: portfolioData.contact.subheading,
     email: portfolioData.contact.email,
     tel: portfolioData.contact.phone,
     social: portfolioData.social.reduce((acc, s) => {
@@ -138,7 +151,7 @@ export const DATA = {
 
   work: portfolioData.experience.map((exp) => ({
     company: exp.company,
-    href: "",
+    href: exp.companyUrl || "",
     badges: exp.technologies,
     location: exp.location,
     title: exp.role,
@@ -153,9 +166,40 @@ export const DATA = {
     href: "",
     degree: edu.degree + (edu.grade ? ` (${edu.grade})` : ""),
     logoUrl: "",
-    start: edu.startYear.toString(),
-    end: edu.endYear.toString(),
+    start: String(edu.startYear ?? ""),
+    end: String(edu.endYear ?? "Present"),
   })),
+
+  resume: {
+    experience: portfolioData.experience.map((exp) => ({
+      id: exp.id,
+      role: exp.role,
+      company: exp.company,
+      companyUrl: exp.companyUrl || "",
+      employmentType: exp.employmentType,
+      location: exp.location,
+      period: `${exp.startDate} - ${exp.endDate || "Present"}`,
+      points: exp.points,
+      technologies: exp.technologies ?? [],
+    })),
+    education: portfolioData.education.map((edu) => ({
+      id: edu.id,
+      degree: edu.degree,
+      institution: edu.institution,
+      location: edu.location,
+      grade: edu.grade,
+      points: edu.points ?? [],
+      period: `${edu.startYear ?? ""} - ${edu.endYear ?? "Present"}`,
+    })),
+    certifications: portfolioData.certifications.map((c) => ({
+      id: c.id,
+      name: c.name,
+      issuer: c.issuer,
+      points: c.points ?? [],
+      year: c.year ? String(c.year) : "",
+      url: c.credentialUrl,
+    })),
+  },
 
   projects: projectsData.projects.map((proj) => {
     const projectLinks = [];
@@ -175,7 +219,7 @@ export const DATA = {
     }
     if (proj.links.demo) {
       projectLinks.push({
-        type: "Demo",
+        type: "Watch Video",
         href: proj.links.demo,
         icon: "globe",
       });
@@ -185,7 +229,7 @@ export const DATA = {
       slug: proj.slug,
       title: proj.title,
       href: `/projects/${proj.slug}`,
-      dates: proj.year.toString(),
+      dates: String(proj.year ?? ""),
       active: proj.status === "completed" || proj.status === "in-progress",
       description: proj.tagline,
       technologies: proj.tags,

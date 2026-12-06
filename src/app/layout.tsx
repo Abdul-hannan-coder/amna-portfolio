@@ -1,4 +1,4 @@
-import Navbar from "@/components/navbar";
+import Sidebar from "@/components/sidebar";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { DATA } from "@/data/resume";
@@ -63,7 +63,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* restore the saved sidebar state before first paint so there is no flicker */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('sidebar')==='collapsed')document.documentElement.dataset.sidebar='collapsed'}catch(e){}",
+          }}
+        />
+      </head>
       <body
+        suppressHydrationWarning
         className={cn(
           "min-h-screen bg-background font-sans antialiased relative",
           geist.variable,
@@ -83,10 +93,12 @@ export default function RootLayout({
                 }}
               />
             </div>
-            <div className="relative z-10 max-w-2xl mx-auto py-12 pb-24 sm:py-24 px-6">
-              {children}
+            <Sidebar />
+            <div className="relative z-10 transition-[padding-left] duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] motion-reduce:transition-none lg:pl-[var(--sb-w)]">
+              <div className="mx-auto max-w-[68rem] py-10 px-6 sm:px-10 lg:px-14">
+                {children}
+              </div>
             </div>
-            <Navbar />
           </TooltipProvider>
         </ThemeProvider>
       </body>

@@ -59,7 +59,7 @@ export default async function ProjectPage({ params }: Props) {
       {/* Back Link */}
       <div className="flex justify-start mb-8">
         <Link 
-          href="/#projects" 
+          href="/#portfolio" 
           className="text-sm text-muted-foreground hover:text-foreground transition-colors border border-border rounded-xl px-3 py-1.5 inline-flex items-center gap-1.5 group bg-card/50"
         >
           <ChevronLeft className="size-4 group-hover:-translate-x-0.5 transition-transform" />
@@ -85,8 +85,22 @@ export default async function ProjectPage({ params }: Props) {
         </p>
       </div>
 
-      {/* Featured Banner Image */}
-      {project.image && (
+      {/* Project walkthrough video (falls back to banner image) */}
+      {project.video?.embedUrl ? (
+        <div className="w-full mb-10 overflow-hidden border border-border rounded-2xl shadow-xl bg-muted">
+          <div className="relative w-full" style={{ paddingTop: "45%" }}>
+            <iframe
+              src={`${project.video.embedUrl}?autopause=0&title=0&byline=0&portrait=0`}
+              title={project.video.title || project.title}
+              className="absolute inset-0 w-full h-full"
+              frameBorder="0"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      ) : project.image && (
         <div className="w-full mb-10 overflow-hidden border border-border rounded-2xl shadow-xl bg-muted max-h-[400px] flex items-center justify-center">
           <img 
             src={project.image} 
@@ -161,7 +175,7 @@ export default async function ProjectPage({ params }: Props) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-xs border border-border rounded-lg px-2.5 py-1 bg-background text-foreground hover:bg-muted transition-colors font-medium"
               >
-                <ExternalLink className="size-3" /> Demo
+                <ExternalLink className="size-3" /> Watch Video
               </a>
             )}
             {!project.links.live && !project.links.github && !project.links.demo && (
@@ -203,9 +217,9 @@ export default async function ProjectPage({ params }: Props) {
         </div>
 
         <div className="border border-border/80 rounded-2xl p-6 bg-card/20 relative overflow-hidden">
-          <div className="absolute top-0 left-0 w-1.5 h-full bg-emerald-500/60" />
+          <div className="absolute top-0 left-0 w-1.5 h-full bg-primary/60" />
           <h2 className="text-lg font-bold text-foreground mb-2 inline-flex items-center gap-2">
-            <CheckCircle2 className="size-4 text-emerald-500" /> The Solution
+            <CheckCircle2 className="size-4 text-foreground" /> The Solution
           </h2>
           <div className="text-sm leading-relaxed text-muted-foreground prose dark:prose-invert">
             <Markdown>{project.solution}</Markdown>
@@ -241,9 +255,9 @@ export default async function ProjectPage({ params }: Props) {
             {project.outcomes.map((outcome, idx) => (
               <li 
                 key={idx} 
-                className="flex items-start gap-3 text-sm text-muted-foreground leading-relaxed p-4 border border-border/60 rounded-xl bg-emerald-500/5 hover:bg-emerald-500/10 transition-colors"
+                className="flex items-start gap-3 text-sm text-muted-foreground leading-relaxed p-4 border border-border/60 rounded-xl bg-muted/40 hover:bg-muted/70 transition-colors"
               >
-                <div className="mt-0.5 p-0.5 rounded-full bg-emerald-500/10 text-emerald-500">
+                <div className="mt-0.5 p-0.5 rounded-full bg-primary/10 text-primary">
                   <Check className="size-3.5 stroke-3" />
                 </div>
                 <span>{outcome}</span>

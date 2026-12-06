@@ -178,7 +178,7 @@
   }
 
   .prose blockquote {
-    @apply border-l-4 border-amber-500! pl-4 italic bg-muted/50 p-4 rounded-md rounded-l-none;
+    @apply border-l-4 border-primary! pl-4 italic bg-muted/50 p-4 rounded-md rounded-l-none;
   }
 
   .prose blockquote p {
@@ -260,4 +260,38 @@
 
 .scrollbar-custom::-webkit-scrollbar-thumb:hover {
   background: var(--muted-foreground);
+}
+/* keep anchored sections clear of the mobile top bar */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+@media (min-width: 1024px) {
+  section[id] {
+    scroll-margin-top: 2rem;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scale the whole page up on large screens so content fills the space instead of floating
+   in wide margins. Everything is sized in rem, so it all grows together. */
+@media (min-width: 1280px) {
+  html {
+    font-size: 112.5%;
+  }
+}
+@media (min-width: 1680px) {
+  html {
+    font-size: 125%;
+  }
+}
+
+/* Sidebar width: the sidebar and the page content both follow this one value, so they
+   always move together. A script in the layout sets data-sidebar before first paint. */
+:root {
+  --sb-w: 18rem;
+}
+html[data-sidebar="collapsed"] {
+  --sb-w: 4.5rem;
 }

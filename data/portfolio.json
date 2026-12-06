@@ -1,7 +1,7 @@
 {
     "meta": {
-        "version": "1.0.0",
-        "lastUpdated": "2026-11-17",
+        "version": "2.0.0",
+        "lastUpdated": "2026-12-06",
         "locale": "en"
     },
     "personal": {
@@ -9,8 +9,8 @@
         "firstName": "Areej",
         "lastName": "Fatyma",
         "title": "AI Automation & GoHighLevel Specialist",
-        "subtitle": "GoHighLevel • CRM Automation • AI Workflows",
-        "avatar": "/images/areej.jpg",
+        "subtitle": "GoHighLevel • n8n • Webhooks • AI Automation",
+        "avatar": "/images/areej.jpeg",
         "resumeUrl": "/Areej_Fatyma_CV.pdf",
         "location": {
             "city": "Bahawalpur",
@@ -21,7 +21,7 @@
         },
         "availability": {
             "status": "available",
-            "label": "Available for freelance & full-time roles",
+            "label": "Available for work",
             "workTypes": [
                 "Full-time",
                 "Freelance",
@@ -31,48 +31,45 @@
         }
     },
     "hero": {
-        "greeting": "Hi, I'm Areej",
-        "headline": "I automate businesses with AI and GoHighLevel.",
+        "greeting": "Hi, I'm Areej Fatyma",
+        "headline": "AI Automation & GoHighLevel Specialist",
         "typewriter": [
             "AI Automation Specialist",
-            "GoHighLevel Expert",
-            "CRM & Workflow Automation",
-            "Sales Funnel Builder"
+            "GoHighLevel Specialist",
+            "Booking & Follow-up Automations",
+            "n8n & Webhook Integrations"
         ],
-        "tagline": "I build and automate booking systems, follow-up automations, and marketing pipelines using GoHighLevel, n8n, webhooks, and AI — helping businesses automate lead generation, newsletters, and content operations.",
+        "tagline": "I build booking systems, follow-up automations, and marketing pipelines using GoHighLevel, n8n, webhooks, and AI, helping businesses automate lead generation, newsletters, and content operations.",
         "primaryCta": {
             "label": "View My Work",
-            "href": "/#projects"
+            "href": "/#portfolio"
         },
         "secondaryCta": {
-            "label": "Download CV",
-            "href": "/Areej_Fatyma_CV.pdf"
+            "label": "Hire Me on Upwork",
+            "href": "https://www.upwork.com/freelancers/~01f621181e09798355"
         }
     },
     "about": {
         "heading": "About Me",
-        "shortBio": "I'm Areej, a Computer Science grad student with a strong interest in technology, CRM systems, and business automation. Experienced in GoHighLevel, CRM management, workflow automations, sales funnels, and third-party integrations.",
+        "shortBio": "I'm Areej Fatyma, a GoHighLevel and AI automation specialist who builds booking systems and follow-up automations for service businesses.",
         "paragraphs": [
-            "I'm Areej, a Computer Science grad student with a strong interest in technology, CRM systems, and business automation. I specialize in GoHighLevel, CRM management, workflow automations, sales funnels, and third-party integrations. Passionate about learning new technologies, solving problems, and building smart solutions that improve business processes."
+            "I'm Areej Fatyma, a GoHighLevel and AI automation specialist with 10+ projects delivered, including a full-time GoHighLevel role at Millionaze. I help service businesses stop losing leads and bookings to manual work.",
+            "I build the booking pages, calendars and CRM pipelines, then automate the SMS and email confirmations, reminders and follow-ups around them. n8n, Make.com, Zapier and webhooks connect everything to your other tools, and Retell AI and Vapi voice agents handle calls.",
+            "The outcome: clients book themselves, reminders send themselves, and your team gets its time back."
         ],
         "highlights": [
-            "GoHighLevel CRM setup and management",
+            "GoHighLevel CRM setup, pipelines and calendars",
             "Booking systems with automated confirmations and reminders",
-            "Follow-up automations and marketing pipelines",
-            "n8n workflow automations and webhook integrations",
-            "Sales funnels and lead generation automation"
+            "SMS and email follow-up automations",
+            "n8n workflows, webhooks and third-party integrations",
+            "Sales funnels and lead generation systems"
         ]
     },
     "stats": [
         {
             "label": "Projects Completed",
-            "value": 1,
+            "value": 10,
             "suffix": "+"
-        },
-        {
-            "label": "Automation Platforms",
-            "value": 3,
-            "suffix": ""
         },
         {
             "label": "Certifications",
@@ -80,64 +77,157 @@
             "suffix": ""
         },
         {
-            "label": "Years in Tech",
-            "value": 1,
-            "suffix": "+"
+            "label": "Core Platforms",
+            "value": 3,
+            "suffix": ""
         }
     ],
     "services": [
         {
-            "id": "ghl-automation",
-            "title": "GoHighLevel Automation",
-            "icon": "workflow",
-            "description": "Complete GoHighLevel setup including booking systems, automated follow-ups, confirmation and reminder workflows, and marketing pipelines tailored to your business needs."
+            "id": "ghl-booking-systems",
+            "title": "GoHighLevel Booking Systems",
+            "icon": "calendar",
+            "description": "End-to-end appointment booking in GoHighLevel: service menus, calendars for each appointment type, and booking forms, with every booking landing straight in your calendar and CRM pipeline.",
+            "image": "/generated/service-ghl-booking-systems.webp",
+            "fallbackImage": "/images/services/ghl-booking-systems.svg"
         },
         {
-            "id": "crm-management",
-            "title": "CRM Management",
+            "id": "follow-up-automation",
+            "title": "Follow-up & Reminder Automations",
+            "icon": "bell",
+            "description": "Automated SMS and email confirmations, reminders, and follow-ups that reduce no-shows and keep leads warm without anyone on your team sending messages by hand.",
+            "image": "/generated/service-follow-up-automation.webp",
+            "fallbackImage": "/images/services/follow-up-automation.svg"
+        },
+        {
+            "id": "crm-pipelines",
+            "title": "CRM Setup & Pipeline Management",
             "icon": "users",
-            "description": "End-to-end CRM configuration and management, including contact organization, pipeline setup, and lead tracking to streamline your sales process."
+            "description": "CRM configuration with clean contact records, tags, custom fields, and pipeline stages, so you can see where every lead and client stands at a glance.",
+            "image": "/generated/service-crm-pipelines.webp",
+            "fallbackImage": "/images/services/crm-pipelines.svg"
         },
         {
-            "id": "workflow-automation",
-            "title": "Workflow Automation",
+            "id": "n8n-ai-automation",
+            "title": "n8n, Webhooks & AI Automation",
             "icon": "zap",
-            "description": "Custom workflow automations using n8n, webhooks, and AI to eliminate repetitive tasks and connect your business tools into seamless, automated pipelines."
+            "description": "Custom n8n workflows and webhook integrations that connect GoHighLevel with your other tools, with AI steps where they save time, such as drafting content, qualifying leads, or routing messages.",
+            "image": "/generated/service-n8n-ai-automation.webp",
+            "fallbackImage": "/images/services/n8n-ai-automation.svg"
         },
         {
-            "id": "sales-funnels",
+            "id": "funnels-lead-gen",
             "title": "Sales Funnels & Lead Generation",
             "icon": "trending-up",
-            "description": "Design and build high-converting sales funnels and lead generation systems that capture, nurture, and convert prospects automatically."
+            "description": "Funnels, landing pages, and lead capture forms built in GoHighLevel and wired into automations that nurture and convert prospects automatically.",
+            "image": "/generated/service-funnels-lead-gen.webp",
+            "fallbackImage": "/images/services/funnels-lead-gen.svg"
         },
         {
-            "id": "integrations",
-            "title": "Third-Party Integrations",
-            "icon": "plug",
-            "description": "Connecting GoHighLevel and other platforms with third-party tools and APIs to create a unified, automated business ecosystem."
-        },
-        {
-            "id": "newsletter-automation",
-            "title": "Newsletter & Content Automation",
+            "id": "newsletter-content-ops",
+            "title": "Newsletter & Content Operations",
             "icon": "mail",
-            "description": "Automated newsletter and content operations that keep your audience engaged with consistent, timely communications without manual effort."
+            "description": "Automated newsletters and content workflows that keep your audience engaged on a consistent schedule while removing the repetitive manual steps.",
+            "image": "/generated/service-newsletter-content-ops.webp",
+            "fallbackImage": "/images/services/newsletter-content-ops.svg"
         }
     ],
     "skills": [
         "GoHighLevel",
         "n8n",
         "Webhooks",
-        "CRM Management",
-        "Sales Funnels",
-        "Workflow Automation",
         "AI Automation",
+        "Workflow Automation",
+        "CRM Management",
+        "Booking Systems",
+        "Calendar Setup",
+        "SMS & Email Automation",
+        "Sales Funnels",
         "Lead Generation",
         "Marketing Pipelines",
         "Third-Party Integrations",
         "HubSpot",
-        "Content Operations"
+        "Inbound Marketing"
     ],
-    "experience": [],
+    "technologies": [
+        {
+            "id": "gohighlevel",
+            "name": "GoHighLevel",
+            "category": "CRM & Automation"
+        },
+        {
+            "id": "retell-ai",
+            "name": "Retell AI",
+            "category": "Voice AI Agents"
+        },
+        {
+            "id": "vapi",
+            "name": "Vapi AI",
+            "category": "Voice AI Agents"
+        },
+        {
+            "id": "n8n",
+            "name": "n8n",
+            "category": "Workflow Automation"
+        },
+        {
+            "id": "make",
+            "name": "Make.com",
+            "category": "Workflow Automation"
+        },
+        {
+            "id": "zapier",
+            "name": "Zapier",
+            "category": "App Integrations"
+        },
+        {
+            "id": "twilio",
+            "name": "Twilio",
+            "category": "SMS & Voice APIs"
+        },
+        {
+            "id": "html",
+            "name": "HTML",
+            "category": "Web Markup"
+        },
+        {
+            "id": "css",
+            "name": "CSS",
+            "category": "Web Styling"
+        },
+        {
+            "id": "javascript",
+            "name": "JavaScript",
+            "category": "Web Scripting"
+        }
+    ],
+    "experience": [
+        {
+            "id": "millionaze",
+            "role": "GoHighLevel Specialist",
+            "company": "Millionaze",
+            "companyUrl": "https://millionaze.com",
+            "employmentType": "Full-time",
+            "location": "Remote",
+            "startDate": "Jun 2026",
+            "endDate": "Oct 2026",
+            "description": "Worked full-time as a GoHighLevel Specialist, building and managing client sub-accounts, booking systems, and automation workflows for service businesses.",
+            "points": [
+                "Built complete appointment booking systems in GoHighLevel, including service menus, calendars, and booking forms",
+                "Created automated SMS and email confirmation, reminder, and follow-up workflows to reduce no-shows",
+                "Set up CRM pipelines so new bookings and leads appear instantly for client teams",
+                "Organized contacts with tags, custom fields, and smart lists to keep CRM data clean and usable",
+                "Connected GoHighLevel with third-party tools using webhooks and n8n"
+            ],
+            "technologies": [
+                "GoHighLevel",
+                "n8n",
+                "Webhooks",
+                "CRM",
+                "SMS & Email Automation"
+            ]
+        }
+    ],
     "education": [
         {
             "id": "bscs",
@@ -145,27 +235,44 @@
             "institution": "Islamia University of Bahawalpur",
             "location": "Bahawalpur, Pakistan",
             "logoUrl": "",
-            "period": "",
-            "startYear": null,
-            "endYear": null
+            "grade": "",
+            "startYear": "Oct 2026",
+            "endYear": "Present",
+            "points": [
+                "Core Courses: Data Structures and Algorithms, Operating Systems, Database Systems, Software Engineering, Computer Networks, Artificial Intelligence",
+                "Specialization Courses: Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Big Data",
+                "Audit Courses: Cloud Computing, Semantic Web"
+            ]
         }
     ],
     "certifications": [
         {
-            "id": "inbound-marketing",
+            "id": "hubspot-inbound-marketing",
             "name": "Inbound Marketing",
             "issuer": "HubSpot",
             "year": 2026,
             "credentialId": "",
-            "credentialUrl": ""
+            "credentialUrl": "",
+            "points": [
+                "Create educational content that moves leads through the buyer's journey",
+                "Offer relevant nurturing experiences to leads and customers",
+                "Use automation and AI tools to streamline marketing processes",
+                "Track content, lead generation and campaign performance through reporting"
+            ]
         },
         {
-            "id": "n8n-certification",
+            "id": "n8n-chatbot-lab",
             "name": "n8n Certification",
             "issuer": "Chatbot Lab",
             "year": null,
             "credentialId": "",
-            "credentialUrl": ""
+            "credentialUrl": "",
+            "points": [
+                "Build automated workflows that connect apps and services",
+                "Start workflows with webhooks, schedules and app triggers",
+                "Integrate third-party tools through APIs",
+                "Add AI steps to automate lead handling, follow-ups and content tasks"
+            ]
         }
     ],
     "awards": [],
@@ -184,8 +291,8 @@
         }
     ],
     "contact": {
-        "heading": "Let's build something",
-        "subheading": "Have a business process that needs automating, or a GoHighLevel project that needs a specialist? I'd love to hear about it.",
+        "heading": "Let's automate your business",
+        "subheading": "Need a booking system, follow-up automations, or a GoHighLevel specialist for your team? Send me a message.",
         "email": "Areejfatyma35@gmail.com",
         "phone": "+92 328 8503568",
         "location": "Pakistan",
@@ -206,10 +313,10 @@
             "url": "https://www.linkedin.com/in/areej-fatyma-9578a324b"
         },
         {
-            "id": "github",
-            "label": "GitHub",
-            "icon": "github",
-            "url": ""
+            "id": "upwork",
+            "label": "Upwork",
+            "icon": "globe",
+            "url": "https://www.upwork.com/freelancers/~01f621181e09798355"
         },
         {
             "id": "whatsapp",
@@ -220,77 +327,34 @@
     ],
     "navigation": [
         {
-            "label": "Home",
-            "href": "/#home"
-        },
-        {
             "label": "About",
             "href": "/#about"
         },
         {
-            "label": "Services",
-            "href": "/#services"
+            "label": "Resume",
+            "href": "/#resume"
         },
         {
-            "label": "Skills",
-            "href": "/#skills"
-        },
-        {
-            "label": "Projects",
-            "href": "/#projects"
-        },
-        {
-            "label": "Experience",
-            "href": "/#experience"
+            "label": "Portfolio",
+            "href": "/#portfolio"
         },
         {
             "label": "Contact",
             "href": "/#contact"
         }
     ],
-    "projects": [
-        {
-            "id": "anna-burns",
-            "title": "Anna Burns Permanent Cosmetic Surgeon",
-            "subtitle": "Fully automated booking system with confirmation and reminder automations and pipelines",
-            "category": "Automation",
-            "tags": [
-                "GoHighLevel",
-                "Booking System",
-                "Automation",
-                "CRM"
-            ],
-            "year": null,
-            "role": "",
-            "problem": "The client needed an automated booking system to handle appointment scheduling, confirmations, and reminders without manual intervention.",
-            "solution": "Built a fully automated booking system with all types of confirmation and reminder automations and pipelines using GoHighLevel.",
-            "features": [
-                "Automated appointment booking system",
-                "Confirmation automations",
-                "Reminder workflows",
-                "Marketing pipelines"
-            ],
-            "technologies": [
-                "GoHighLevel"
-            ],
-            "outcomes": [],
-            "repoUrl": "",
-            "liveUrl": "",
-            "images": []
-        }
-    ],
     "seo": {
-        "title": "Areej Fatyma — AI Automation & GoHighLevel Specialist",
-        "description": "AI Automation and GoHighLevel Specialist building automated booking systems, follow-up automations, marketing pipelines, and CRM solutions for businesses.",
+        "title": "Areej Fatyma | AI Automation & GoHighLevel Specialist",
+        "description": "AI Automation and GoHighLevel Specialist building booking systems, follow-up automations, marketing pipelines, and n8n integrations for businesses.",
         "keywords": [
             "GoHighLevel Specialist",
             "AI Automation",
+            "GoHighLevel Booking System",
             "CRM Automation",
-            "Booking System Automation",
             "n8n Automation",
-            "Sales Funnel Builder",
-            "Lead Generation Automation",
-            "Workflow Automation"
+            "Webhooks",
+            "Sales Funnels",
+            "Lead Generation Automation"
         ],
         "ogImage": "/images/og-areej-fatyma.png",
         "siteUrl": ""

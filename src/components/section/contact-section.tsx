@@ -26,20 +26,27 @@ export default function ContactSection() {
         </div>
         <div className="relative flex flex-col items-start gap-3 text-left">
           <h3 className="text-lg font-semibold text-foreground">
-            Get in Touch
+            {DATA.contact.heading}
           </h3>
           <p className="max-w-lg text-muted-foreground text-left text-sm sm:text-base">
-            Want to chat? Just shoot me a message{" "}
+            {DATA.contact.subheading}{" "}
+            Reach me{" "}
             <Link
               href={contactLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+              className="font-medium text-foreground underline underline-offset-4 hover:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
             >
               on {contactPlatform}
             </Link>{" "}
-            and I&apos;ll respond whenever I can. I will ignore all
-            soliciting.
+            or email{" "}
+            <Link
+              href={`mailto:${DATA.contact.email}`}
+              className="font-medium text-foreground underline underline-offset-4 hover:text-muted-foreground rounded-sm"
+            >
+              {DATA.contact.email}
+            </Link>
+            .
           </p>
         </div>
       </div>

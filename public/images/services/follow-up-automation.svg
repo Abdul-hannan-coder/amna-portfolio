@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 53 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1e3c"/><stop offset="1" stop-color="#0b0b0f"/></linearGradient>
+    <radialGradient id="gl" cx="0.75" cy="0.2" r="0.7"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.38"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="800" height="640" fill="url(#bg)"/><rect width="800" height="640" fill="url(#gl)"/>
+  <g fill="none" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="1.5"><circle cx="640" cy="130" r="150"/><circle cx="640" cy="130" r="220"/><circle cx="640" cy="130" r="290"/></g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"><g transform="translate(120 90)" filter="url(#sh)">
+<rect width="560" height="460" rx="32" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.08"/>
+<circle cx="52" cy="52" r="20" fill="#60a5fa"/><text x="52" y="59" font-size="18" font-weight="700" fill="#0b1b33" text-anchor="middle">M</text>
+<text x="84" y="48" font-size="19" font-weight="700" fill="#fff">Messages</text><text x="84" y="70" font-size="14" fill="#94a3b8">Automated · SMS</text>
+<g transform="translate(36 110)"><rect width="340" height="74" rx="22" fill="#1e293b"/><circle cx="40" cy="37" r="16" fill="#22c55e"/><path d="M32.8 37.8l6.08 6.4 9.6-12.48" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="33" font-size="18" font-weight="700" fill="#fff">Booking confirmed</text><text x="68" y="57" font-size="15" fill="#94a3b8">Fri, 10:30 AM · see you then</text></g>
+<g transform="translate(36 206)"><rect width="380" height="74" rx="22" fill="#1e293b"/>
+<g transform="translate(24 20)"><path d="M16 3a9 9 0 0 0-9 9v6l-3 4h24l-3-4v-6a9 9 0 0 0-9-9z" fill="#60a5fa"/><circle cx="16" cy="28" r="3.5" fill="#60a5fa"/></g>
+<text x="68" y="33" font-size="18" font-weight="700" fill="#fff">Reminder · 24 hours before</text><text x="68" y="57" font-size="15" fill="#94a3b8">Tomorrow at 10:30 AM</text></g>
+<g transform="translate(250 304)"><rect width="270" height="56" rx="28" fill="#60a5fa"/><text x="135" y="35" font-size="18" font-weight="700" fill="#0b1b33" text-anchor="middle">Thanks, see you!</text></g>
+<g transform="translate(36 384)"><rect width="300" height="44" rx="22" fill="#1e293b"/><text x="24" y="28" font-size="15" fill="#94a3b8">Follow-up scheduled · +2 days</text></g>
+</g></g>
+</svg>
