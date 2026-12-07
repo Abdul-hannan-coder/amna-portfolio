@@ -27,6 +27,10 @@ The project cards cut a round notch out of the **bottom-right corner** and show 
 
 > [Style block] A bilingual eye-care clinic booking system visual. Background: deep navy fading to teal, with faint giant eye-chart letters in the background and soft glassy lens circles. Top-left, a small pill that says "Houston Eye Care". Left side, large bold white sans-serif title "Vision Express", below it in aqua "Bilingual booking system". Under that, a pill toggle with "EN" selected (white) and "ES" unselected, next to the words "English & Español". Right-center, a floating, slightly tilted white booking card titled "Choose your exam" with the Spanish line "Elija su examen", and three option rows: "Standard Exam – Examen estándar" (selected, teal outline), "Complete Exam – Examen completo", "Contact Lens Exam – Lentes de contacto", and a teal "Continue" button. Two floating chips: "Booking confirmed" and "¡Cita confirmada!" with green checks. Keep the bottom-right corner and the top-center free of important content.
 
+### 2b. `project-impact-beyond-sunday.png`
+
+> [Style block] A CRM client-journey visual for a sermon-to-short-video service. Background: deep midnight blue fading to warm amber-gold at the horizon, with soft rays of light from the top-left and faint concentric rings. Left side, large bold white sans-serif title "Impact Beyond Sunday", below it in warm gold "Client journey in GoHighLevel". Under that, three small check-mark lines: "Sample requested automatically", "Follow-up tasks created", "Sale to onboarding, tracked". Right-center, a floating, slightly tilted white pipeline board with three stacked horizontal lanes titled "Sample Pipeline", "Sales Pipeline", "Client Onboarding", each showing small stage chips joined by arrows (e.g. "Sample requested" → "Sample sent"; "Discovery call" → "Paid"; "Onboarding"), with one chip glowing amber. A small floating dark chip near the board reads "Follow-up task created". No people, no faces, no church building, no religious symbols or logos. Keep the bottom-right corner and the top-center free of important content.
+
 ---
 
 ## Service previews
@@ -65,6 +69,7 @@ Shown next to the services list, one at a time. Each shows one clear floating in
 |------|----------------|
 | `project-anna-burns.png` | Portfolio card |
 | `project-vision-express.png` | Portfolio card |
+| `project-impact-beyond-sunday.png` | Portfolio card |
 | `service-ghl-booking-systems.png` | Services, item 01 |
 | `service-follow-up-automation.png` | Services, item 02 |
 | `service-crm-pipelines.png` | Services, item 03 |

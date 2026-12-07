@@ -1,8 +1,8 @@
 {
     "meta": {
         "version": "2.0.0",
-        "lastUpdated": "2026-12-06",
-        "total": 2
+        "lastUpdated": "2026-12-07",
+        "total": 3
     },
     "categories": [
         {
@@ -132,6 +132,65 @@
                 "github": "",
                 "caseStudy": "",
                 "demo": "https://vimeo.com/1247082349"
+            }
+        },
+        {
+            "id": "impact-beyond-sunday",
+            "slug": "impact-beyond-sunday-sermon-clips",
+            "title": "Impact Beyond Sunday",
+            "subtitle": "GoHighLevel pipelines that track every client from sermon submission to sample, sale, and onboarding",
+            "category": "automation",
+            "tags": [
+                "GoHighLevel",
+                "CRM Pipelines",
+                "Follow-up Tasks",
+                "Lead Tracking"
+            ],
+            "featured": true,
+            "order": 3,
+            "year": 2026,
+            "status": "completed",
+            "role": "GoHighLevel Specialist responsible for the form, pipelines, and follow-up automation",
+            "duration": "",
+            "client": "Impact Beyond Sunday",
+            "githubUrl": "",
+            "liveUrl": "",
+            "tagline": "I built the GoHighLevel pipelines behind a service that turns church sermons into short-form videos, tracking every client from first submission to onboarding.",
+            "description": "Impact Beyond Sunday turns pastors' and churches' Sunday sermons into short-form videos to share all week. I set up the GoHighLevel system behind it: a submission form, three connected pipelines, and automatic follow-up tasks, so the team can see where every client stands.",
+            "problem": "The service has several manual steps (producing a sample, a sales call, payment, onboarding), and without one place to track them, it's easy to lose track of which church is at which stage or forget to follow up after a sample goes out.",
+            "solution": "I built the client journey in GoHighLevel. When a church submits a sermon through the form, the lead enters the Sample Requested stage automatically. The team produces and approves the sample manually, and once it is sent, GoHighLevel creates a follow-up task for them. Interested clients book a discovery call, which moves them into the Sales Pipeline, and after the sale and payment they move into the Client Onboarding (Post-Sale) pipeline, where the remaining onboarding steps are handled by the team.",
+            "features": [
+                "Sermon submission form that places each lead into the Sample Requested stage automatically",
+                "Pipeline for tracking sample production and approval",
+                "Automatic follow-up task for the team once a sample is sent",
+                "Discovery call booking that moves interested clients into the Sales Pipeline",
+                "Client Onboarding (Post-Sale) pipeline once the sale and payment are complete"
+            ],
+            "techStack": [
+                "GoHighLevel",
+                "CRM Pipelines",
+                "GHL Forms",
+                "GHL Calendars",
+                "GHL Workflows"
+            ],
+            "outcomes": [
+                "The team can follow each client from sermon submission to sample, sales, payment, and onboarding in one place",
+                "Follow-up tasks are created automatically after each sample, so no lead is forgotten",
+                "Clients move between pipelines as they progress, with the manual steps clearly separated from the automated ones"
+            ],
+            "image": "/generated/project-impact-beyond-sunday.webp",
+            "video": {
+                "provider": "vimeo",
+                "id": "1249089778",
+                "embedUrl": "https://player.vimeo.com/video/1249089778",
+                "title": "Impact Beyond Sunday: GoHighLevel client journey and pipelines walkthrough"
+            },
+            "gallery": [],
+            "links": {
+                "live": "",
+                "github": "",
+                "caseStudy": "",
+                "demo": "https://vimeo.com/1249089778"
             }
         }
     ]
