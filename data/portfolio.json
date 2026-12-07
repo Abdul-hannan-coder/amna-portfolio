@@ -247,6 +247,20 @@
     ],
     "certifications": [
         {
+            "id": "aspire-leaders-program",
+            "name": "Aspire Leaders Program",
+            "issuer": "Aspire Institute",
+            "year": 2026,
+            "credentialId": "",
+            "credentialUrl": "/certificates/aspire-leaders-program.pdf",
+            "points": [
+                "Completed all modules and 40 hours of coursework in December 2026",
+                "Built self-confidence and critical thinking skills",
+                "Strengthened communication skills",
+                "Joined a global community committed to positive social impact"
+            ]
+        },
+        {
             "id": "hubspot-inbound-marketing",
             "name": "Inbound Marketing",
             "issuer": "HubSpot",

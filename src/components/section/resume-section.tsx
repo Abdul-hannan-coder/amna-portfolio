@@ -218,6 +218,16 @@ export default function ResumeSection() {
                       )}
                     </h3>
                     <Points items={cert.points} className="mt-4" />
+                    {cert.url && (
+                      <a
+                        href={cert.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-4 inline-block text-sm font-medium text-foreground underline underline-offset-4"
+                      >
+                        View certificate ↗
+                      </a>
+                    )}
                   </li>
                 </BlurFade>
               ))}
