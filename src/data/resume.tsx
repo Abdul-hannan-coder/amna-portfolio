@@ -178,7 +178,9 @@ export const DATA = {
       companyUrl: exp.companyUrl || "",
       employmentType: exp.employmentType,
       location: exp.location,
-      period: `${exp.startDate} - ${exp.endDate || "Present"}`,
+      period: exp.startDate
+        ? `${exp.startDate} - ${exp.endDate || "Present"}`
+        : "",
       points: exp.points,
       technologies: exp.technologies ?? [],
     })),

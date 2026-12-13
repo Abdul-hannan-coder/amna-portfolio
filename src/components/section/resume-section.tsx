@@ -131,8 +131,13 @@ export default function ResumeSection() {
               >
                 <TimelineDot active={jobs.active === index} />
 
-                <p className={eyebrow}>{job.period}</p>
-                <h3 className="mt-2 text-xl font-bold tracking-tight text-foreground">
+                {job.period && <p className={eyebrow}>{job.period}</p>}
+                <h3
+                  className={cn(
+                    "text-xl font-bold tracking-tight text-foreground",
+                    job.period && "mt-2"
+                  )}
+                >
                   {job.role}
                 </h3>
                 {job.companyUrl ? (

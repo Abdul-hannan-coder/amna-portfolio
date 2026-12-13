@@ -226,6 +226,29 @@
                 "CRM",
                 "SMS & Email Automation"
             ]
+        },
+        {
+            "id": "ai-squad-volunteer",
+            "role": "Volunteer GoHighLevel (GHL) Trainer",
+            "company": "School Community: AI Squad",
+            "companyUrl": "",
+            "employmentType": "Volunteer",
+            "location": "",
+            "startDate": "",
+            "endDate": "",
+            "description": "Volunteer trainer providing free, practical GoHighLevel training to a 9,800+ member learning community.",
+            "points": [
+                "Provided free, practical GoHighLevel training and guidance to a 9,800+ member learning community",
+                "Teach CRM setup, workflows, funnels, pipelines, calendars, forms, automations, and lead management through practical examples",
+                "Create assignments and real-world practice projects to help learners develop hands-on GoHighLevel skills",
+                "Share practical knowledge and implementation strategies based on real project experience"
+            ],
+            "technologies": [
+                "GoHighLevel",
+                "CRM",
+                "Workflows",
+                "Funnels"
+            ]
         }
     ],
     "education": [
@@ -262,12 +285,13 @@
         },
         {
             "id": "hubspot-inbound-marketing",
-            "name": "Inbound Marketing",
+            "name": "Inbound Certified",
             "issuer": "HubSpot",
             "year": 2026,
-            "credentialId": "",
-            "credentialUrl": "",
+            "credentialId": "60b36202bb3e47df9a13586ff92a7b94",
+            "credentialUrl": "/certificates/hubspot-inbound-certified.jpg",
             "points": [
+                "Valid from Sep 2026 to Oct 2028",
                 "Create educational content that moves leads through the buyer's journey",
                 "Offer relevant nurturing experiences to leads and customers",
                 "Use automation and AI tools to streamline marketing processes",
@@ -276,11 +300,11 @@
         },
         {
             "id": "n8n-chatbot-lab",
-            "name": "n8n Certification",
-            "issuer": "Chatbot Lab",
-            "year": null,
-            "credentialId": "",
-            "credentialUrl": "",
+            "name": "n8n Chatbot Lab Masterclass",
+            "issuer": "DataCrumbs",
+            "year": 2026,
+            "credentialId": "AER-3242141A",
+            "credentialUrl": "/certificates/n8n-chatbot-lab-masterclass.jpg",
             "points": [
                 "Build automated workflows that connect apps and services",
                 "Start workflows with webhooks, schedules and app triggers",
