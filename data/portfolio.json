@@ -355,12 +355,6 @@
             "label": "Upwork",
             "icon": "globe",
             "url": "https://www.upwork.com/freelancers/~01f621181e09798355"
-        },
-        {
-            "id": "whatsapp",
-            "label": "WhatsApp",
-            "icon": "message-circle",
-            "url": "https://wa.me/923288503568"
         }
     ],
     "navigation": [

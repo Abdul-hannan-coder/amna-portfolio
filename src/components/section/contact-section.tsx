@@ -3,11 +3,8 @@ import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 
 export default function ContactSection() {
-  const contactLink = DATA.contact.social.LinkedIn?.url || 
-                      DATA.contact.social.WhatsApp?.url || 
-                      `mailto:${DATA.contact.email}`;
-  const contactPlatform = DATA.contact.social.LinkedIn?.url ? "LinkedIn" : 
-                            DATA.contact.social.WhatsApp?.url ? "WhatsApp" : "Email";
+  const contactLink = DATA.contact.social.LinkedIn?.url || `mailto:${DATA.contact.email}`;
+  const contactPlatform = DATA.contact.social.LinkedIn?.url ? "LinkedIn" : "Email";
 
   return (
     <div className="flex min-h-0 flex-col gap-y-4">

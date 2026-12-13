@@ -76,7 +76,6 @@ const getSkillIcon = (name: string) => {
 const getSocialIcon = (id: string, icon: string) => {
   const key = id.toLowerCase();
   if (key === "email" || key === "mail") return Icons.email;
-  if (key === "whatsapp") return Icons.whatsapp;
   if (key === "upwork") return Upwork;
   return Icons[key as keyof typeof Icons] || Icons.globe;
 };
